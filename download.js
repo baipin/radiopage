@@ -2,6 +2,7 @@ const updateManifest = "https://radio.baipon.com/android.json";
 const playApk = document.getElementById("play-apk");
 const apkVersion = document.getElementById("apk-version");
 const languageToggle = document.getElementById("language-toggle");
+const languageSelect = document.getElementById("language-select");
 const languageCurrent = document.getElementById("language-current");
 const languageMenu = document.getElementById("language-options");
 const languagePicker = languageToggle.parentElement;
@@ -16,8 +17,12 @@ function renderApkVersion() {
   apkVersion.textContent = version ? `${description} · v${version}` : description;
 }
 
+function supportsLanguage(language) {
+  return Object.prototype.hasOwnProperty.call(locales, language);
+}
+
 function setLanguage(language) {
-  const selectedLanguage = Object.hasOwn(locales, language) ? language : "zh-CN";
+  const selectedLanguage = supportsLanguage(language) ? language : "zh-CN";
   const copy = locales[selectedLanguage];
 
   document.documentElement.lang = selectedLanguage;
@@ -25,6 +30,7 @@ function setLanguage(language) {
   const selectedOption = languageOptions.find((option) => option.value === selectedLanguage);
   languageCurrent.textContent = selectedOption.textContent;
   languageCurrent.lang = selectedLanguage;
+  languageSelect.value = selectedLanguage;
   languageOptions.forEach((option) => option.setAttribute("aria-pressed", option === selectedOption));
   localizedText.forEach((element) => { element.textContent = copy[element.dataset.text]; });
   localizedLabels.forEach((element) => element.setAttribute("aria-label", copy[element.dataset.label]));
@@ -49,15 +55,21 @@ languageMenu.addEventListener("click", (event) => {
   const option = event.target.closest("button");
   if (!option) return;
 
-  setLanguage(option.value);
+  chooseLanguage(option.value);
   showLanguageMenu(false);
   languageToggle.focus();
+});
+
+languageSelect.addEventListener("change", () => chooseLanguage(languageSelect.value));
+
+function chooseLanguage(language) {
+  setLanguage(language);
   try {
-    localStorage.setItem("baipin-download-language", option.value);
+    localStorage.setItem("baipin-download-language", language);
   } catch {
     // The current language remains selected when storage is unavailable.
   }
-});
+}
 
 languagePicker.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && !languageMenu.hidden) {
@@ -103,7 +115,7 @@ function browserLanguage() {
       const traditional = ["hant", "tw", "hk", "mo"].some((tag) => subtags.includes(tag));
       return traditional ? "zh-TW" : "zh-CN";
     }
-    if (Object.hasOwn(locales, base)) return base;
+    if (supportsLanguage(base)) return base;
   }
   return "zh-CN";
 }
@@ -114,7 +126,7 @@ try {
 } catch {
   // Browser preferences also work when storage is unavailable.
 }
-setLanguage(Object.hasOwn(locales, preferredLanguage) ? preferredLanguage : browserLanguage());
+setLanguage(supportsLanguage(preferredLanguage) ? preferredLanguage : browserLanguage());
 
 async function updatePlayApk() {
   try {

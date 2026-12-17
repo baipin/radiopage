@@ -82,6 +82,33 @@ nav a:hover, .site-footer a:hover { color: var(--green); text-decoration: underl
   font-weight: 650;
   cursor: pointer;
 }
+.language-touch { display: none; }
+@media (pointer: coarse) {
+  .language .language-toggle, .language .language-options { display: none; }
+  .language-touch { display: block; position: relative; color: var(--green); }
+  .language-touch .icon {
+    position: absolute;
+    inset-inline-start: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    font-size: 16px;
+  }
+  .language-touch .language-chevron { inset-inline: auto 10px; }
+  .language-touch select {
+    appearance: none;
+    min-height: 44px;
+    padding: 8px 28px 8px 34px;
+    max-width: 176px;
+    border: 1px solid var(--rule);
+    border-radius: 11px;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 650;
+  }
+}
 .language-toggle:hover, .language-toggle[aria-expanded="true"] { border-color: #a8c4b6; background: #edf6ef; }
 #language-current { color: var(--ink); }
 .language-toggle[aria-expanded="true"] .language-chevron { transform: rotate(180deg); }
