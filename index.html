@@ -42,8 +42,8 @@
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero" aria-labelledby="hero-title">
+  <main>
+    <section class="container hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow"><span class="icon" aria-hidden="true">headphones</span> <span data-text="eyebrow">在线网络收音机</span></p>
         <h1 id="hero-title"><span data-text="headlineFirst">把世界</span><span data-text="headlineSecond">调到耳边。</span></h1>
@@ -70,7 +70,7 @@
       </figure>
     </section>
 
-    <section class="downloads" id="download" aria-labelledby="download-title">
+    <section class="container downloads" id="download" aria-labelledby="download-title">
       <div class="section-heading">
         <h2 id="download-title" data-text="download">下载 Android 版</h2>
         <p data-text="choose">选择适合你设备的安装方式</p>
@@ -95,60 +95,88 @@
     </section>
 
     <section class="features" aria-labelledby="features-title">
-      <div class="section-heading">
+      <div class="container section-heading">
         <h2 id="features-title" data-text="features">收听功能</h2>
       </div>
       <div class="feature-grid">
-        <article class="feature-card feature-auto">
+        <article class="feature-card feature-auto" id="feature-auto" aria-labelledby="feature-auto-title" tabindex="-1">
           <div class="feature-copy">
-            <h3 data-text="autoProxy">自动反代电台</h3>
+            <h3 id="feature-auto-title" data-text="autoProxy">自动反代电台</h3>
             <p data-text="autoProxyDescription">电台直连播放失败时，App 会自动尝试通过反向代理连接电台。</p>
           </div>
           <div class="feature-art" aria-hidden="true">
             <div class="feature-motif"><i></i><i></i><i></i><i></i><i></i></div>
             <span class="feature-icon icon">route</span>
           </div>
+          <a class="feature-next" href="#feature-custom">
+            <span data-text="customStations">自定义电台</span>
+            <span class="icon" aria-hidden="true">arrow_downward</span>
+          </a>
         </article>
-        <article class="feature-card feature-custom">
+        <article class="feature-card feature-custom" id="feature-custom" aria-labelledby="feature-custom-title" tabindex="-1">
           <div class="feature-copy">
-            <h3 data-text="customStations">自定义电台</h3>
+            <h3 id="feature-custom-title" data-text="customStations">自定义电台</h3>
             <p data-text="customStationsDescription">输入电台名称和音频流地址，把喜欢的电台添加到自己的列表。</p>
           </div>
           <div class="feature-art" aria-hidden="true">
             <div class="feature-motif"><i></i><i></i><i></i><i></i><i></i></div>
             <span class="feature-icon icon">add_circle</span>
           </div>
+          <a class="feature-next" href="#feature-speed">
+            <span data-text="customProxy">自定义电台反代加速</span>
+            <span class="icon" aria-hidden="true">arrow_downward</span>
+          </a>
         </article>
-        <article class="feature-card feature-speed">
+        <article class="feature-card feature-speed" id="feature-speed" aria-labelledby="feature-speed-title" tabindex="-1">
           <div class="feature-copy">
-            <h3 data-text="customProxy">自定义电台反代加速</h3>
+            <h3 id="feature-speed-title" data-text="customProxy">自定义电台反代加速</h3>
             <p data-text="customProxyDescription">自己添加的电台也可以启用反向代理加速，改善直连不稳定时的收听体验。</p>
           </div>
           <div class="feature-art" aria-hidden="true">
             <div class="feature-motif"><i></i><i></i><i></i><i></i><i></i></div>
             <span class="feature-icon icon">bolt</span>
           </div>
+          <a class="feature-next" href="#feature-music">
+            <span data-text="nowPlaying">识别正在播放的音乐</span>
+            <span class="icon" aria-hidden="true">arrow_downward</span>
+          </a>
         </article>
-        <article class="feature-card feature-music">
+        <article class="feature-card feature-music" id="feature-music" aria-labelledby="feature-music-title" tabindex="-1">
           <div class="feature-copy">
-            <h3 data-text="nowPlaying">识别正在播放的音乐</h3>
+            <h3 id="feature-music-title" data-text="nowPlaying">识别正在播放的音乐</h3>
             <p data-text="nowPlayingDescription">App 会自动识别电台正在播放的音乐，可在「正在播放」界面查看。</p>
           </div>
           <div class="feature-art" aria-hidden="true">
             <div class="feature-motif"><i></i><i></i><i></i><i></i><i></i></div>
             <span class="feature-icon icon">headphones</span>
           </div>
+          <a class="feature-next" href="#get-started">
+            <span data-text="download">下载 Android 版</span>
+            <span class="icon" aria-hidden="true">arrow_downward</span>
+          </a>
         </article>
       </div>
     </section>
 
-    <section class="support" aria-labelledby="support-title">
+
+
+    <section class="container support" aria-labelledby="support-title">
       <span class="support-icon icon" aria-hidden="true">mail</span>
       <div class="support-copy">
         <h2 id="support-title" data-text="support">技术支持</h2>
         <p data-text="supportDescription">遇到安装或播放问题？欢迎邮件联系。</p>
       </div>
       <a class="support-link" href="mailto:root@baipin.pw">root@baipin.pw <span class="icon" aria-hidden="true">arrow_outward</span></a>
+    </section>
+
+    <section class="container footer-actions" id="get-started" aria-labelledby="footer-actions-title" tabindex="-1">
+      <h2 id="footer-actions-title" data-text="download">下载 Android 版</h2>
+      <div class="footer-buttons">
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.baipon.radio">
+          <img src="assets/google-play-badge.png" alt="在 Google Play 安装" data-alt="installGooglePlay" width="646" height="250">
+        </a>
+        <a class="button button-web" href="https://radio.baipon.com"><span class="icon" aria-hidden="true">globe</span> <span data-text="openWeb">打开网页版</span> <span class="icon arrow" aria-hidden="true">arrow_outward</span></a>
+      </div>
     </section>
   </main>
 
