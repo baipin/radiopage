@@ -86,8 +86,9 @@ languagePicker.addEventListener("keydown", (event) => {
   languageOptions[next].focus();
 });
 
-languagePicker.addEventListener("focusout", (event) => {
-  if (!languagePicker.contains(event.relatedTarget)) showLanguageMenu(false);
+// Touch browsers can blur the focused option before dispatching the tapped option's click.
+document.addEventListener("focusin", (event) => {
+  if (!languagePicker.contains(event.target)) showLanguageMenu(false);
 });
 
 document.addEventListener("pointerdown", (event) => {
