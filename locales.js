@@ -14,6 +14,7 @@ const locales = {
     autoProxy: "自动反代电台", autoProxyDescription: "电台直连播放失败时，App 会自动尝试通过反向代理连接电台。",
     customStations: "自定义电台", customStationsDescription: "输入电台名称和音频流地址，把喜欢的电台添加到自己的列表。",
     customProxy: "自定义电台反代加速", customProxyDescription: "自己添加的电台也可以启用反向代理加速，改善直连不稳定时的收听体验。",
+    nowPlaying: "识别正在播放的音乐", nowPlayingDescription: "App 会自动识别电台正在播放的音乐，可在「正在播放」界面查看。",
     support: "技术支持", supportDescription: "遇到安装或播放问题？欢迎邮件联系。",
   },
   "zh-TW": {
@@ -31,6 +32,7 @@ const locales = {
     autoProxy: "自動反向代理", autoProxyDescription: "電台直連播放失敗時，App 會自動嘗試透過反向代理連線。",
     customStations: "自訂電台", customStationsDescription: "輸入電台名稱和音訊串流網址，就能將喜愛的電台加入自己的清單。",
     customProxy: "自訂電台代理加速", customProxyDescription: "自行新增的電台也能啟用反向代理加速，改善直連不穩定時的收聽體驗。",
+    nowPlaying: "辨識正在播放的音樂", nowPlayingDescription: "App 會自動辨識電台正在播放的音樂，可在「播放中」畫面查看。",
     support: "技術支援", supportDescription: "遇到安裝或播放問題？歡迎來信。",
   },
   en: {
@@ -48,6 +50,7 @@ const locales = {
     autoProxy: "Automatic proxy fallback", autoProxyDescription: "If a station fails to play over a direct connection, the app automatically retries through a reverse proxy.",
     customStations: "Custom stations", customStationsDescription: "Add a station to your list by entering its name and stream URL.",
     customProxy: "Proxy acceleration for custom stations", customProxyDescription: "Enable reverse proxy acceleration for stations you add to improve playback when the direct connection is unstable.",
+    nowPlaying: "Identify the music on air", nowPlayingDescription: "The app automatically identifies music on the station and shows it in Now Playing.",
     support: "Technical support", supportDescription: "Email us for help with installation or playback.",
   },
   ja: {
@@ -65,6 +68,7 @@ const locales = {
     autoProxy: "自動プロキシ接続", autoProxyDescription: "放送局に直接接続して再生できない場合、アプリがリバースプロキシ経由で自動的に再接続を試みます。",
     customStations: "放送局を追加", customStationsDescription: "放送局名と音声ストリームの URL を入力して、自分のリストに登録できます。",
     customProxy: "追加した放送局のプロキシ加速", customProxyDescription: "直接接続が不安定な場合は、自分で追加した放送局にもリバースプロキシによる加速を有効にできます。",
+    nowPlaying: "放送中の曲を識別", nowPlayingDescription: "ラジオで流れている曲をアプリが自動で識別し、再生中の画面に表示します。",
     support: "技術サポート", supportDescription: "インストールや再生でお困りの場合は、メールでお問い合わせください。",
   },
   ko: {
@@ -82,6 +86,7 @@ const locales = {
     autoProxy: "자동 프록시 전환", autoProxyDescription: "방송국에 직접 연결해 재생하지 못하면 앱이 리버스 프록시를 통해 자동으로 다시 연결을 시도합니다.",
     customStations: "사용자 지정 방송국", customStationsDescription: "방송국 이름과 오디오 스트림 URL을 입력해 원하는 방송국을 내 목록에 추가할 수 있습니다.",
     customProxy: "사용자 지정 방송국 프록시 가속", customProxyDescription: "직접 연결이 불안정할 때는 직접 추가한 방송국에도 리버스 프록시 가속을 사용할 수 있습니다.",
+    nowPlaying: "방송 중인 음악 찾기", nowPlayingDescription: "앱이 라디오에서 나오는 음악을 자동으로 식별해 현재 재생 화면에 표시합니다.",
     support: "기술 지원", supportDescription: "설치나 재생에 문제가 있으면 이메일로 문의해 주세요.",
   },
   id: {
@@ -99,6 +104,7 @@ const locales = {
     autoProxy: "Peralihan proxy otomatis", autoProxyDescription: "Jika stasiun gagal diputar lewat koneksi langsung, aplikasi otomatis mencoba kembali melalui reverse proxy.",
     customStations: "Stasiun kustom", customStationsDescription: "Masukkan nama stasiun dan URL streaming audio untuk menambahkannya ke daftar Anda.",
     customProxy: "Akselerasi proxy untuk stasiun kustom", customProxyDescription: "Aktifkan akselerasi reverse proxy pada stasiun yang Anda tambahkan jika koneksi langsung tidak stabil.",
+    nowPlaying: "Kenali musik yang sedang diputar", nowPlayingDescription: "Aplikasi otomatis mengenali musik yang diputar stasiun dan menampilkannya di layar Sedang Diputar.",
     support: "Dukungan teknis", supportDescription: "Hubungi kami lewat email jika mengalami masalah pemasangan atau pemutaran.",
   },
   es: {
@@ -116,6 +122,7 @@ const locales = {
     autoProxy: "Conexión automática por proxy", autoProxyDescription: "Si falla la reproducción por conexión directa, la app vuelve a intentar conectarse mediante un proxy inverso.",
     customStations: "Emisoras personalizadas", customStationsDescription: "Añade una emisora a tu lista introduciendo su nombre y la URL de la transmisión de audio.",
     customProxy: "Aceleración por proxy para tus emisoras", customProxyDescription: "Activa la aceleración mediante proxy inverso en las emisoras que añadas si la conexión directa es inestable.",
+    nowPlaying: "Identifica la música en antena", nowPlayingDescription: "La app reconoce automáticamente la música que emite la emisora y la muestra en la pantalla de reproducción.",
     support: "Soporte técnico", supportDescription: "Escríbenos si necesitas ayuda con la instalación o la reproducción.",
   },
 };
