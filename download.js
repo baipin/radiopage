@@ -136,3 +136,30 @@ async function updatePlayApk() {
 }
 
 updatePlayApk();
+
+function animateFeatureCopy() {
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (reducedMotion.matches || !("IntersectionObserver" in window) || !Element.prototype.animate) return;
+
+  const observer = new IntersectionObserver((entries) => {
+    for (const { isIntersecting, target } of entries) {
+      if (!isIntersecting) continue;
+      observer.unobserve(target);
+      if (reducedMotion.matches) continue;
+
+      [...target.children].forEach((element, index) => {
+        element.animate(
+          [
+            { opacity: 0, transform: "translateY(22px)" },
+            { opacity: 1, transform: "translateY(0)" },
+          ],
+          { duration: 540, delay: index * 100, easing: "cubic-bezier(.2,.7,.25,1)", fill: "backwards" },
+        );
+      });
+    }
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll(".feature-copy").forEach((element) => observer.observe(element));
+}
+
+animateFeatureCopy();

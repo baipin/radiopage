@@ -407,13 +407,25 @@ h1 span + span { color: var(--green); }
 }
 .feature-card:active .feature-icon { transform: rotate(var(--tilt)) scale(.94); }
 .feature-next:active, .play-badge:active, .footer-buttons .button:active { transform: scale(.96); }
+/* Living room photo from the WordPress Photo Directory (CC0).
+   https://wordpress.org/photos/photo/47469edc99/ */
 .footer-actions {
   display: grid;
+  align-content: center;
   justify-items: center;
   gap: 18px;
-  padding-block: clamp(50px, 8vw, 100px);
+  min-height: clamp(300px, 38vw, 480px);
+  margin-block: 0 34px;
+  padding: 42px 20px;
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at center, #21170fbd, #21170f63),
+    #44352b url("assets/footer-living-room.webp") center 58% / cover no-repeat;
+  color: #fff;
   text-align: center;
 }
+.footer-actions :focus-visible { outline-color: #fff; }
+.footer-buttons .button-web { color: var(--ink); }
 .footer-actions h2 { font-size: clamp(27px, 4vw, 45px); letter-spacing: -.035em; }
 .footer-buttons { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 16px; }
 .play-badge { display: block; width: 174px; border-radius: 10px; transition: transform .22s; }
