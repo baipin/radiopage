@@ -466,6 +466,7 @@ h1 span + span { color: var(--green); }
   color: var(--muted);
   font-size: 12px;
 }
+.footer-links { display: flex; flex-wrap: wrap; gap: 10px 18px; }
 :lang(en) .footer-secondary, :lang(es) .footer-secondary, :lang(id) .footer-secondary { display: none; }
 .footer-divider { margin-inline: 5px; color: #73887c; }
 
