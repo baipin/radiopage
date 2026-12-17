@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8faf6">
+  <meta name="description" content="下载百品电台 Android App，或打开网页版，收听来自世界各地的广播电台。">
+  <title>下载百品电台 · Baipin Radio</title>
+  <link rel="icon" href="assets/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="locales.js" defer></script>
+  <script src="download.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <span class="brand-icon"><img src="assets/logo.webp" alt="" width="26" height="26"></span>
+        <span><span data-text="brand">百品电台</span><small>BAIPIN RADIO</small></span>
+      </a>
+      <nav aria-label="主导航" data-label="nav">
+        <a href="#download"><span data-text="navDownload">Android 下载</span></a>
+        <a class="nav-web" href="https://radio.baipon.com"><span data-text="openWeb">打开网页版</span> <span class="icon" aria-hidden="true">arrow_outward</span></a>
+      </nav>
+      <div class="language">
+        <button class="language-toggle" id="language-toggle" type="button" aria-expanded="false" aria-controls="language-options">
+          <span class="visually-hidden" data-text="language">语言</span>
+          <span class="icon" aria-hidden="true">globe</span>
+          <span id="language-current" lang="zh-CN">简体中文</span>
+          <span class="icon language-chevron" aria-hidden="true">expand_more</span>
+        </button>
+        <div class="language-options" id="language-options" hidden>
+          <button type="button" value="zh-CN" lang="zh-CN" aria-pressed="true">简体中文</button>
+          <button type="button" value="zh-TW" lang="zh-TW" aria-pressed="false">繁體中文</button>
+          <button type="button" value="en" lang="en" aria-pressed="false">English</button>
+          <button type="button" value="ja" lang="ja" aria-pressed="false">日本語</button>
+          <button type="button" value="ko" lang="ko" aria-pressed="false">한국어</button>
+          <button type="button" value="id" lang="id" aria-pressed="false">Bahasa Indonesia</button>
+          <button type="button" value="es" lang="es" aria-pressed="false">Español</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="icon" aria-hidden="true">headphones</span> <span data-text="eyebrow">在线网络收音机</span></p>
+        <h1 id="hero-title"><span data-text="headlineFirst">把世界</span><span data-text="headlineSecond">调到耳边。</span></h1>
+        <p class="intro" data-text="intro">用百品电台收听世界各地的广播。无论是音乐、新闻还是陪伴日常的节目，打开 App 或网页就能听。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#download"><span class="icon" aria-hidden="true">download</span> <span data-text="download">下载 Android 版</span></a>
+          <a class="button button-web" href="https://radio.baipon.com"><span class="icon" aria-hidden="true">globe</span> <span data-text="openWeb">打开网页版</span> <span class="icon arrow" aria-hidden="true">arrow_outward</span></a>
+        </div>
+      </div>
+
+      <figure class="showcase">
+        <figcaption class="preview-label"><span data-text="preview">界面预览</span><span class="label-divider" aria-hidden="true"></span><span data-text="platforms">网页 / 手机</span></figcaption>
+        <div class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="desktop-frame">
+          <div class="browser-bar" aria-hidden="true">
+            <span class="browser-dots"><i></i><i></i><i></i></span>
+            <span class="browser-address">radio.baipon.com</span>
+          </div>
+          <img src="assets/radio-desktop.webp" alt="百品电台桌面网页版，显示播放器和多列电台列表" data-alt="desktopAlt" width="1728" height="1056">
+        </div>
+        <div class="mobile-frame">
+          <img src="assets/radio-mobile.webp" alt="百品电台手机界面预览，显示适配窄屏的播放器和双列电台列表" data-alt="mobileAlt" width="585" height="1113">
+        </div>
+      </figure>
+    </section>
+
+    <section class="downloads" id="download" aria-labelledby="download-title">
+      <div class="section-heading">
+        <h2 id="download-title" data-text="download">下载 Android 版</h2>
+        <p data-text="choose">选择适合你设备的安装方式</p>
+      </div>
+      <div class="download-grid">
+        <a class="download-card" href="https://play.google.com/store/apps/details?id=com.baipon.radio">
+          <span class="card-icon store" aria-hidden="true"><span class="play-mark"></span></span>
+          <span class="card-copy"><strong>Google Play</strong><span data-text="storeDescription">通过 Play 商店安装</span></span>
+          <span class="card-arrow icon" aria-hidden="true">arrow_outward</span>
+        </a>
+        <a class="download-card" id="play-apk" href="https://radio.baipon.com/app/1.0.4.apk">
+          <span class="card-icon apk icon" aria-hidden="true">download</span>
+          <span class="card-copy"><strong data-text="apk">Play 商店 APK</strong><span id="apk-version">直接下载安装包 · v1.0.4</span></span>
+          <span class="card-arrow icon" aria-hidden="true">arrow_downward</span>
+        </a>
+        <a class="download-card" href="https://radio.baipon.com/app/playfree/app-release.apk">
+          <span class="card-icon free icon" aria-hidden="true">smartphone</span>
+          <span class="card-copy"><strong data-text="free">无 Play 框架版</strong><span data-text="freeDescription">适用于没有 Google Play 服务的设备</span></span>
+          <span class="card-arrow icon" aria-hidden="true">arrow_downward</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="features" aria-labelledby="features-title">
+      <div class="section-heading">
+        <h2 id="features-title" data-text="features">收听功能</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon icon" aria-hidden="true">route</span>
+          <h3 data-text="autoProxy">自动反代电台</h3>
+          <p data-text="autoProxyDescription">电台直连播放失败时，App 会自动尝试通过反向代理连接电台。</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon icon" aria-hidden="true">add_circle</span>
+          <h3 data-text="customStations">自定义电台</h3>
+          <p data-text="customStationsDescription">输入电台名称和音频流地址，把喜欢的电台添加到自己的列表。</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon icon" aria-hidden="true">bolt</span>
+          <h3 data-text="customProxy">自定义电台反代加速</h3>
+          <p data-text="customProxyDescription">自己添加的电台也可以启用反向代理加速，改善直连不稳定时的收听体验。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="support" aria-labelledby="support-title">
+      <span class="support-icon icon" aria-hidden="true">mail</span>
+      <div class="support-copy">
+        <h2 id="support-title" data-text="support">技术支持</h2>
+        <p data-text="supportDescription">遇到安装或播放问题？欢迎邮件联系。</p>
+      </div>
+      <a class="support-link" href="mailto:root@baipin.pw">root@baipin.pw <span class="icon" aria-hidden="true">arrow_outward</span></a>
+    </section>
+  </main>
+
+  <footer class="container site-footer">
+    <span><span data-text="brand">百品电台</span> <span class="footer-secondary"><span class="footer-divider" aria-hidden="true">/</span> Baipin Radio</span></span>
+    <a href="https://radio.baipon.com">radio.baipon.com <span class="icon" aria-hidden="true">arrow_outward</span></a>
+  </footer>
+</body>
+</html>
