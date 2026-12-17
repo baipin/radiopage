@@ -1,6 +1,6 @@
 const locales = {
   "zh-CN": {
-    brand: "百品电台", title: "下载百品电台 · Baipin Radio",
+    brand: "百品电台",
     nav: "主导航", language: "语言", navDownload: "Android 下载", openWeb: "打开网页版",
     eyebrow: "在线网络收音机", headlineFirst: "把世界", headlineSecond: "调到耳边。",
     intro: "用百品电台收听世界各地的广播。无论是音乐、新闻还是陪伴日常的节目，打开 App 或网页就能听。",
@@ -17,7 +17,7 @@ const locales = {
     support: "技术支持", supportDescription: "遇到安装或播放问题？欢迎邮件联系。",
   },
   "zh-TW": {
-    brand: "百品電台", title: "下載百品電台 · Baipin Radio",
+    brand: "百品電台",
     nav: "主導覽", language: "語言", navDownload: "Android 下載", openWeb: "開啟網頁版",
     eyebrow: "線上網路收音機", headlineFirst: "把世界", headlineSecond: "調到耳邊。",
     intro: "用百品電台收聽世界各地的廣播。無論是音樂、新聞還是陪伴日常的節目，開啟 App 或網頁就能聽。",
@@ -34,7 +34,7 @@ const locales = {
     support: "技術支援", supportDescription: "遇到安裝或播放問題？歡迎來信。",
   },
   en: {
-    brand: "Baipin Radio", title: "Download Baipin Radio",
+    brand: "Baipin Radio",
     nav: "Main navigation", language: "Language", navDownload: "Android downloads", openWeb: "Open web player",
     eyebrow: "Online radio", headlineFirst: "Tune in to", headlineSecond: "the world.",
     intro: "Discover radio stations around the world. Listen to music, news, and shows in the app or right in your browser.",
@@ -51,7 +51,7 @@ const locales = {
     support: "Technical support", supportDescription: "Email us for help with installation or playback.",
   },
   ja: {
-    brand: "百品ラジオ", title: "百品ラジオをダウンロード",
+    brand: "百品ラジオ",
     nav: "メインナビゲーション", language: "言語", navDownload: "Android 版", openWeb: "ブラウザで聴く",
     eyebrow: "インターネットラジオ", headlineFirst: "世界の声を、", headlineSecond: "耳もとに。",
     intro: "世界中のラジオ局から、音楽やニュース、さまざまな番組を。アプリやブラウザですぐに聴けます。",
@@ -68,7 +68,7 @@ const locales = {
     support: "技術サポート", supportDescription: "インストールや再生でお困りの場合は、メールでお問い合わせください。",
   },
   ko: {
-    brand: "바이핀 라디오", title: "바이핀 라디오 다운로드",
+    brand: "바이핀 라디오",
     nav: "주 메뉴", language: "언어", navDownload: "Android 다운로드", openWeb: "웹에서 듣기",
     eyebrow: "인터넷 라디오", headlineFirst: "세상의 소리를", headlineSecond: "내 귀에.",
     intro: "전 세계 라디오 방송을 만나 보세요. 앱이나 브라우저에서 음악, 뉴스, 다양한 프로그램을 들을 수 있어요.",
@@ -85,7 +85,7 @@ const locales = {
     support: "기술 지원", supportDescription: "설치나 재생에 문제가 있으면 이메일로 문의해 주세요.",
   },
   id: {
-    brand: "Baipin Radio", title: "Unduh Baipin Radio",
+    brand: "Baipin Radio",
     nav: "Navigasi utama", language: "Bahasa", navDownload: "Unduhan Android", openWeb: "Dengarkan di web",
     eyebrow: "Radio online", headlineFirst: "Dengarkan", headlineSecond: "suara dunia.",
     intro: "Jelajahi stasiun radio dari seluruh dunia. Dengarkan musik, berita, dan beragam acara lewat aplikasi atau browser.",
@@ -102,7 +102,7 @@ const locales = {
     support: "Dukungan teknis", supportDescription: "Hubungi kami lewat email jika mengalami masalah pemasangan atau pemutaran.",
   },
   es: {
-    brand: "Baipin Radio", title: "Descarga Baipin Radio",
+    brand: "Baipin Radio",
     nav: "Navegación principal", language: "Idioma", navDownload: "Descargas para Android", openWeb: "Escuchar en la web",
     eyebrow: "Radio en línea", headlineFirst: "Sintoniza", headlineSecond: "el mundo.",
     intro: "Descubre emisoras de todo el mundo. Escucha música, noticias y programas en la app o desde tu navegador.",

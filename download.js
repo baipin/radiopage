@@ -21,7 +21,6 @@ function setLanguage(language) {
   const copy = locales[selectedLanguage];
 
   document.documentElement.lang = selectedLanguage;
-  document.title = copy.title;
   document.querySelector('meta[name="description"]').content = copy.intro;
   const selectedOption = languageOptions.find((option) => option.value === selectedLanguage);
   languageCurrent.textContent = selectedOption.textContent;
